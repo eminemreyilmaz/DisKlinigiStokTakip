@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Anamakine: 127.0.0.1
--- Üretim Zamanı: 24 Ara 2026, 00:27:00
+-- Üretim Zamanı: 24 Ara 2026, 01:30:00
 -- Sunucu sürümü: 10.11.20-MariaDB
 -- PHP Sürümü: 8.6.1
 
@@ -96,8 +96,7 @@ INSERT INTO `malzemeler` (`id`, `malzeme_kodu`, `ad`, `kategori_id`, `tedarikci_
 (2, 'MLZ-002', 'Artikain Anestezik Ampul', 2, 1, 'Kutu', 'LOT-2512B', '2027-01-03', 3, 6, 380.00),
 (3, 'MLZ-003', 'Pudrasız Nitril Eldiven (M)', 3, 2, 'Kutu', 'LOT-2603C', '2027-12-22', 3, 10, 145.00),
 (4, 'MLZ-004', 'Sterilizasyon Rulosu 10cm', 4, 2, 'Rulo', 'LOT-2508D', '2026-12-17', 7, 3, 210.00),
-(5, 'MLZ-005', 'Elmas Rond Frez Seti', 5, 1, 'Set', 'LOT-2602E', NULL, 9, 4, 310.00),
-(6, 'MLZ-006', 'Diş İpi', 2, NULL, 'Adet', NULL, '2027-06-24', 4, 5, 290.00);
+(5, 'MLZ-005', 'Elmas Rond Frez Seti', 5, 1, 'Set', 'LOT-2602E', NULL, 9, 4, 310.00);
 
 -- --------------------------------------------------------
 
@@ -144,8 +143,7 @@ CREATE TABLE `tedarikciler` (
 
 INSERT INTO `tedarikciler` (`id`, `firma_adi`, `yetkili_kisi`, `telefon`, `email`, `adres`) VALUES
 (1, 'Anadolu Dental Depo', 'Mehmet Kaya', '0362 555 10 20', 'siparis@anadoludental.example', 'Samsun'),
-(2, 'Karadeniz Medikal', 'Zeynep Aksoy', '0212 555 30 40', 'satis@karadenizmed.example', 'İstanbul'),
-(4, 'emin firma', 'emre', '05327576432', 'emre@gmail.com', 'trabzon');
+(2, 'Karadeniz Medikal', 'Zeynep Aksoy', '0212 555 30 40', 'satis@karadenizmed.example', 'İstanbul');
 
 --
 -- Dökümü yapılmış tablolar için indeksler

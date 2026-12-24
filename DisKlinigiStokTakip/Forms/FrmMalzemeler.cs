@@ -154,6 +154,8 @@ namespace DisKlinigiStokTakip.Forms
             if (dgvMalzemeler.Columns.Count == 0)
                 return;
 
+            dgvMalzemeler.ColumnHeadersHeight = 48;
+
             string[] gizli = { "id", "kategori_id", "tedarikci_id" };
             foreach (string colName in gizli)
             {
@@ -161,16 +163,16 @@ namespace DisKlinigiStokTakip.Forms
                     dgvMalzemeler.Columns[colName]!.Visible = false;
             }
 
-            AyarlaSutun("malzeme_kodu", "Kod", 11);
+            AyarlaSutun("malzeme_kodu", "Kod", 10);
             AyarlaSutun("ad", "Malzeme Adı", 24);
-            AyarlaSutun("kategori_adi", "Kategori", 16);
-            AyarlaSutun("firma_adi", "Tedarikçi", 16);
-            AyarlaSutun("birim", "Birim", 9);
-            AyarlaSutun("lot_no", "Lot No", 11);
+            AyarlaSutun("kategori_adi", "Kategori", 17);
+            AyarlaSutun("firma_adi", "Tedarikçi", 19);
+            AyarlaSutun("birim", "Birim", 8);
+            AyarlaSutun("lot_no", "Lot No", 12);
             AyarlaSutun("son_kullanma_tarihi", "SKT", 12, "dd.MM.yyyy", "-");
             AyarlaSutun("guncel_stok", "Stok", 7, null, null, DataGridViewContentAlignment.MiddleCenter);
             AyarlaSutun("kritik_stok", "Kritik", 7, null, null, DataGridViewContentAlignment.MiddleCenter);
-            AyarlaSutun("birim_fiyat", "Fiyat (TL)", 11, "N2", null, DataGridViewContentAlignment.MiddleRight);
+            AyarlaSutun("birim_fiyat", "Fiyat (TL)", 13, "N2", null, DataGridViewContentAlignment.MiddleRight);
         }
 
         private void AyarlaSutun(

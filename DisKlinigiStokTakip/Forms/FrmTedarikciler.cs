@@ -75,12 +75,12 @@ namespace DisKlinigiStokTakip.Forms
             if (dgvTedarikciler.Columns["id"] != null)
                 dgvTedarikciler.Columns["id"]!.Visible = false;
 
-            AyarlaSutun("firma_adi", "Firma Adı", 24);
-            AyarlaSutun("yetkili_kisi", "Yetkili Kişi", 16);
+            AyarlaSutun("firma_adi", "Firma Adı", 22);
+            AyarlaSutun("yetkili_kisi", "Yetkili Kişi", 15);
             AyarlaSutun("telefon", "Telefon", 14);
-            AyarlaSutun("email", "E-posta", 18);
-            AyarlaSutun("adres", "Adres", 22);
-            AyarlaSutun("malzeme_sayisi", "Malzeme", 10, DataGridViewContentAlignment.MiddleCenter);
+            AyarlaSutun("email", "E-posta", 26);
+            AyarlaSutun("adres", "Adres", 15);
+            AyarlaSutun("malzeme_sayisi", "Malzeme", 9, DataGridViewContentAlignment.MiddleCenter);
         }
 
         private void AyarlaSutun(
